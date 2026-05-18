@@ -1,9 +1,7 @@
 font/
-webfonts/
 *.mp4
 *.ttf
 *.eot
-*.svg
 
 images/*.mp4
 
